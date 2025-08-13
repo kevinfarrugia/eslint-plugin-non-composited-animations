@@ -1,0 +1,80 @@
+{
+  "name": "eslint-plugin-non-composited-animations",
+  "version": "1.11.0",
+  "description": "ESLint plugin for enforcing best practices in CSS by preventing non-composited-animations.",
+  "author": "Kevin Farrugia",
+  "license": "MIT",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "css",
+    "css-in-js",
+    "concentric",
+    "alphabetical",
+    "typescript",
+    "style",
+    "ordering",
+    "zero-runtime"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kevinfarrugia/eslint-plugin-non-composited-animations.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kevinfarrugia/eslint-plugin-non-composited-animations/issues"
+  },
+  "homepage": "https://github.com/kevinfarrugia/eslint-plugin-non-composited-animations#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "!dist/**/__tests__",
+    "!dist/css-sample/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "format": "prettier --write .",
+    "lint": "eslint src --ext .ts --fix --max-warnings 0",
+    "prepublishOnly": "npm run lint && npm run build",
+    "publish": "npm publish --access public",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "version:update": "node scripts/update-version.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "peerDependencies": {
+    "eslint": ">=8.57.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.0",
+    "@types/node": "^20.17.24",
+    "@typescript-eslint/eslint-plugin": "^8.26.1",
+    "@typescript-eslint/parser": "^8.26.1",
+    "@typescript-eslint/rule-tester": "^8.26.1",
+    "@typescript-eslint/utils": "^8.26.1",
+    "@vitest/coverage-v8": "3.0.8",
+    "eslint": "^9.22.0",
+    "eslint-config-prettier": "^10.1.1",
+    "eslint-import-resolver-typescript": "^3.8.5",
+    "eslint-plugin-eslint-plugin": "^6.4.0",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-vitest-rule-tester": "^1.1.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "3.0.8"
+  }
+}
