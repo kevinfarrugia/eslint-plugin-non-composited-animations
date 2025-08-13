@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-non-composited-animations",
-  "version": "1.11.0",
+  "version": "0.1.0",
   "description": "ESLint plugin for enforcing best practices in CSS by preventing non-composited-animations.",
   "author": "Kevin Farrugia",
   "license": "MIT",
